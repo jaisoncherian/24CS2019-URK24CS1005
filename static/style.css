@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f6fb;
+    color: #252b42;
+    padding: 55px 7%;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: #252b42;
+    text-align: center;
+}
+
+form {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555d73;
+}
+
+input {
+    padding: 12px 15px;
+    border: 1px solid #e1e5ee;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #6658d3;
+    box-shadow: 0 0 0 3px #6658d31a;
+}
+
+button, input[type="submit"] {
+    background: #6658d3;
+    color: white;
+    border: none;
+    padding: 12px 23px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: #5143bd;
+    transform: translateY(-2px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+th {
+    background: #f8f8fc;
+    color: #737b91;
+    text-align: left;
+    padding: 18px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+}
+
+td {
+    padding: 19px 18px;
+    border-top: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background: #fafaff;
+}
+
+td a {
+    color: #e05265;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+@media(max-width: 700px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
